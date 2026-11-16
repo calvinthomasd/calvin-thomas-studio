@@ -3,7 +3,7 @@
 import { useEffect, useRef } from 'react'
 import styles from './Tagline.module.css'
 
-const PARAGRAPH = 'We make you look good. Headshots that feel real, photos that get you noticed. We create natural, modern, photos for actors, business professionals, and corporate teams. Sessions are relaxed, easy, and genuinely fun.'
+const PARAGRAPH = 'We make you look good. Headshots that feel real, photos that get you noticed. We create natural, modern, portraits for actors, business professionals, and corporate teams. Sessions are relaxed, easy, and genuinely fun.'
 
 export default function Tagline() {
   const ref = useRef<HTMLElement>(null)

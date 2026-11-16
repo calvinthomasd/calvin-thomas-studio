@@ -66,26 +66,33 @@
   object-position: center top;
 }
 
-/* ─── Sequential crossfade — 7 images, 8.4s cycle, 1.2s stagger ─── */
-/* Each image fades in while the previous fades out (0.4s overlap) */
+/* ─── Sequential crossfade — 11 images, 8.8s cycle, 0.8s stagger ─── */
+/* Each image fades in over 0.4s on top of the previous one, then drops a layer
+   when the next image starts (0.8s) and fades out underneath it. Raising the
+   incoming image keeps every transition identical, including the loop from
+   the last image back to the first (which is earlier in the DOM).
+   Keyframe percentages are of 8.8s: 0.4s in, on top until 0.8s, out 1.12–1.52s. */
 @keyframes dissolve {
-  0%    { opacity: 0; }
-  5%    { opacity: 1; }
-  14%   { opacity: 1; }
-  19%   { opacity: 0; }
-  100%  { opacity: 0; }
+  0%      { opacity: 0; z-index: 2; }
+  4.545%  { opacity: 1; }
+  9.09%   { z-index: 2; }
+  9.091%  { z-index: 1; }
+  12.727% { opacity: 1; }
+  17.273% { opacity: 0; }
+  100%    { opacity: 0; z-index: 1; }
 }
 
-.d1  { animation: dissolve 12s  0s    ease-in-out infinite backwards; }
-.d2  { animation: dissolve 12s  1.2s  ease-in-out infinite backwards; }
-.d3  { animation: dissolve 12s  2.4s  ease-in-out infinite backwards; }
-.d4  { animation: dissolve 12s  3.6s  ease-in-out infinite backwards; }
-.d5  { animation: dissolve 12s  4.8s  ease-in-out infinite backwards; }
-.d6  { animation: dissolve 12s  6.0s  ease-in-out infinite backwards; }
-.d7  { animation: dissolve 12s  7.2s  ease-in-out infinite backwards; }
-.d8  { animation: dissolve 12s  8.4s  ease-in-out infinite backwards; }
-.d9  { animation: dissolve 12s  9.6s  ease-in-out infinite backwards; }
-.d10 { animation: dissolve 12s  10.8s ease-in-out infinite backwards; }
+.d1  { animation: dissolve 8.8s 0.0s ease-in-out infinite backwards; }
+.d2  { animation: dissolve 8.8s 0.8s ease-in-out infinite backwards; }
+.d3  { animation: dissolve 8.8s 1.6s ease-in-out infinite backwards; }
+.d4  { animation: dissolve 8.8s 2.4s ease-in-out infinite backwards; }
+.d5  { animation: dissolve 8.8s 3.2s ease-in-out infinite backwards; }
+.d6  { animation: dissolve 8.8s 4.0s ease-in-out infinite backwards; }
+.d7  { animation: dissolve 8.8s 4.8s ease-in-out infinite backwards; }
+.d8  { animation: dissolve 8.8s 5.6s ease-in-out infinite backwards; }
+.d9  { animation: dissolve 8.8s 6.4s ease-in-out infinite backwards; }
+.d10 { animation: dissolve 8.8s 7.2s ease-in-out infinite backwards; }
+.d11 { animation: dissolve 8.8s 8.0s ease-in-out infinite backwards; }
 
 /* ─── Keyframes ─── */
 @keyframes fadeUp {
