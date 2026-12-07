@@ -96,7 +96,7 @@ export default function ActorPricing() {
             <div className={styles.packageGrid}>
               <div className={styles.packageCol}>
                 <p className={styles.packageName}>Classic Session</p>
-                <p className={styles.packagePrice}><span className={styles.currency}>$</span>475</p>
+                <p className={styles.packagePrice}><span className={styles.currency}>$</span>550</p>
                 <ul className={styles.featureList}>
                   <li>2.5 hour shoot</li>
                   <li>450+ photos (unwatermarked)</li>
@@ -108,7 +108,7 @@ export default function ActorPricing() {
               </div>
               <div className={styles.packageCol}>
                 <p className={styles.packageName}>Mini Session</p>
-                <p className={styles.packagePrice}><span className={styles.currency}>$</span>375</p>
+                <p className={styles.packagePrice}><span className={styles.currency}>$</span>425</p>
                 <ul className={styles.featureList}>
                   <li>1 hour shoot</li>
                   <li>200+ photos (unwatermarked)</li>
