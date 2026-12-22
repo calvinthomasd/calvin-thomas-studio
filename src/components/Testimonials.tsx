@@ -44,6 +44,26 @@ const pairs = [
       name: 'Ingmar',
     },
   ],
+  [
+    {
+      quote: "Gabi is PHENOMENAL! I needed a refresh to reflect a new branding of my company. She listened to everything I was trying to accomplish with such care and consideration.",
+      name: 'Lori',
+    },
+    {
+      quote: "Calvin created a comfortable, warm environment for my headshot session, and was responsive and accommodating throughout the revision/editing process afterwards. I'm so grateful to have amazing shots that make me feel beautiful and confident!",
+      name: 'Miranda',
+    },
+  ],
+  [
+    {
+      quote: "Look no further if you're tired of the same corporate headshots and want something that represents YOU. Gabi is a true professional and joy to work with.",
+      name: 'Angus',
+    },
+    {
+      quote: "I can’t recommend Calvin enough. One of the best in the business here in Toronto, made the process easy and I am so happy with my photos!",
+      name: 'Riley',
+    },
+  ],
 ]
 
 export default function Testimonials() {

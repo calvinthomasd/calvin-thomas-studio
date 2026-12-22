@@ -64,6 +64,7 @@ export default function Gallery() {
                   alt={img.alt}
                   fill
                   sizes="(max-width: 768px) 50vw, 317px"
+                  loading={img.id === 8 ? 'eager' : 'lazy'}
                   className={styles.image}
                 />
               </div>

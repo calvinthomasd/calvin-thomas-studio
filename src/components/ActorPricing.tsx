@@ -45,7 +45,7 @@ const faqs = [
   },
   {
     q: "Why do you only photograph one actor per day?",
-    a: (<><p>Because your session deserves our full creative energy. Every shoot is different and we put a lot into each one, exploring new ideas, experimenting with lighting and styling, and pushing to get something we&apos;ve never gotten before. That kind of focus takes everything we&apos;ve got.</p><p>After a two-and-a-half hour session, we wouldn&apos;t be able to bring that same level of presence and creativity to another client. So we don&apos;t try to. One actor, one day. That&apos;s how we make sure every session gets our best.</p></>),
+    a: (<><p>Because your session deserves our full creative energy. Every shoot is different and we put a lot into each one, exploring new ideas, experimenting with lighting and styling, and pushing to get something we&apos;ve never gotten before. That kind of focus takes everything we&apos;ve got.</p><p>After a two hour session, we wouldn&apos;t be able to bring that same level of presence and creativity to another client. So we don&apos;t try to. One actor, one day. That&apos;s how we make sure every session gets our best.</p></>),
   },
   {
     q: "I have facial hair. Can I change my look mid-session?",
@@ -98,7 +98,7 @@ export default function ActorPricing() {
                 <p className={styles.packageName}>Classic Session</p>
                 <p className={styles.packagePrice}><span className={styles.currency}>$</span>550</p>
                 <ul className={styles.featureList}>
-                  <li>2.5 hour shoot</li>
+                  <li>2 hour shoot</li>
                   <li>450+ photos (unwatermarked)</li>
                   <li>You keep every photo</li>
                   <li>Unlimited wardrobe changes</li>
