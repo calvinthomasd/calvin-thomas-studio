@@ -202,13 +202,8 @@ const images: { src: string; alt: string }[] = [
 export default function ProfessionalGallery() {
   const itemRefs = useRef<(HTMLDivElement | null)[]>([])
   const [lightboxIndex, setLightboxIndex] = useState<number | null>(null)
-  const [mounted, setMounted] = useState(false)
-
-  // eslint-disable-next-line react-hooks/set-state-in-effect
-  useEffect(() => { setMounted(true) }, [])
 
   useEffect(() => {
-    if (!mounted) return
     const observer = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
@@ -224,7 +219,7 @@ export default function ProfessionalGallery() {
       if (el) observer.observe(el)
     })
     return () => observer.disconnect()
-  }, [mounted])
+  }, [])
 
   const closeLightbox = useCallback(() => setLightboxIndex(null), [])
 
@@ -252,7 +247,7 @@ export default function ProfessionalGallery() {
     return () => { document.body.style.overflow = '' }
   }, [lightboxIndex])
 
-  if (!mounted || images.length === 0) return null
+  if (images.length === 0) return null
 
   return (
     <>
