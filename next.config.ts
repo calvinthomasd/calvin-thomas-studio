@@ -54,6 +54,7 @@ const nextConfig: NextConfig = {
       { source: '/booking',                 destination: '/bookings',              permanent: true },
       { source: '/actor-headshots-toronto', destination: '/actors',                permanent: true },
       { source: '/2259-2',                  destination: '/',                      permanent: true },
+      { source: '/index.html',              destination: '/',                      permanent: true },
     ]
   },
 }
