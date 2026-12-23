@@ -1,5 +1,6 @@
 import ActorHero from '@/components/ActorHero'
 import ActorGallery from '@/components/ActorGallery'
+import BookingActions from '@/components/BookingActions'
 
 export const metadata = {
   title: 'Actor Headshots Toronto',
@@ -46,6 +47,7 @@ export default function ActorsPage() {
       <main>
         <ActorHero />
         <ActorGallery />
+        <BookingActions placement="gallery" pricingHref="/actors/pricing" />
       </main>
     </>
   )

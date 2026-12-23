@@ -1,6 +1,7 @@
 import AboutHero from '@/components/AboutHero'
 import AboutCalvin from '@/components/AboutCalvin'
 import AboutGabi from '@/components/AboutGabi'
+import BookingActions from '@/components/BookingActions'
 
 export const metadata = {
   title: 'About',
@@ -27,6 +28,7 @@ export default function AboutPage() {
       <AboutHero />
       <AboutCalvin />
       <AboutGabi />
+      <BookingActions placement="about" />
     </main>
   )
 }

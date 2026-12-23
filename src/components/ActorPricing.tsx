@@ -1,6 +1,7 @@
 import Photo from './Photo'
 import styles from './ActorPricing.module.css'
 import FAQ from './FAQ'
+import BookingActions from './BookingActions'
 
 const faqs = [
   {
@@ -120,6 +121,8 @@ export default function ActorPricing() {
               </div>
             </div>
 
+            <BookingActions placement="packages" />
+
             <div className={styles.addons}>
               <h2 className={styles.altHeading}>OPTIONAL ADD-ONS<span className={styles.dot}>.</span></h2>
               <div className={styles.addonRow}>
@@ -193,6 +196,8 @@ export default function ActorPricing() {
       <div className={styles.faqWrap}>
         <FAQ items={faqs} />
       </div>
+
+      <BookingActions />
 
     </main>
   )

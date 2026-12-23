@@ -1,5 +1,6 @@
 import ProfessionalHero from '@/components/ProfessionalHero'
 import ProfessionalGallery from '@/components/ProfessionalGallery'
+import BookingActions from '@/components/BookingActions'
 
 export const metadata = {
   title: 'Professional Headshots Toronto',
@@ -46,6 +47,7 @@ export default function ProfessionalsPage() {
       <main>
         <ProfessionalHero />
         <ProfessionalGallery />
+        <BookingActions placement="gallery" pricingHref="/professionals/pricing" />
       </main>
     </>
   )

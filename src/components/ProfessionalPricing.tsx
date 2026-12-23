@@ -1,6 +1,7 @@
 import Photo from './Photo'
 import styles from './ProfessionalPricing.module.css'
 import FAQ from './FAQ'
+import BookingActions from './BookingActions'
 
 const faqs = [
   {
@@ -120,6 +121,7 @@ export default function ProfessionalPricing() {
                 </ul>
               </div>
             </div>
+            <BookingActions placement="packages" />
           </div>
         </div>
       </section>
@@ -145,6 +147,7 @@ export default function ProfessionalPricing() {
                 </ul>
               </div>
             </div>
+            <BookingActions placement="packages" />
           </div>
         </div>
       </section>
@@ -225,6 +228,8 @@ export default function ProfessionalPricing() {
       <div className={styles.faqWrap}>
         <FAQ items={faqs} />
       </div>
+
+      <BookingActions />
 
     </main>
   )
