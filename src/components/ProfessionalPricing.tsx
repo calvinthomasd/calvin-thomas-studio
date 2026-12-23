@@ -1,4 +1,4 @@
-import Image from 'next/image'
+import Photo from './Photo'
 import styles from './ProfessionalPricing.module.css'
 import FAQ from './FAQ'
 
@@ -69,7 +69,7 @@ export default function ProfessionalPricing() {
         <div className={styles.heroGallery}>
           {heroImages.map((img, i) => (
             <div key={i} className={styles.heroGalleryItem}>
-              <Image src={img.src} alt={img.alt} fill sizes="(max-width: 900px) 33vw, 17vw" className={styles.heroImage} priority={i < 3} />
+              <Photo src={img.src} alt={img.alt} fill sizes="(max-width: 900px) 33vw, 17vw" className={styles.heroImage} priority={i < 3} />
             </div>
           ))}
         </div>

@@ -1,4 +1,4 @@
-import Image from 'next/image'
+import Photo from './Photo'
 import styles from './About.module.css'
 
 const items = [
@@ -36,7 +36,7 @@ export default function About() {
           </div>
           <p className={styles.text}>{item.text}</p>
           <div className={styles.imageWrap}>
-            <Image
+            <Photo
               src={item.photo}
               alt={item.alt}
               fill

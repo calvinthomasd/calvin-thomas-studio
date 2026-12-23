@@ -1,4 +1,4 @@
-import Image from 'next/image'
+import Photo from './Photo'
 import styles from './ActorPricing.module.css'
 import FAQ from './FAQ'
 
@@ -74,11 +74,11 @@ export default function ActorPricing() {
           </h1>
         </div>
         <div className={styles.heroImageWrap}>
-          <Image
+          <Photo
             src="/actor-gallery/actress-headshot-dark-background-editorial-toronto.jpg"
             alt="Editorial Toronto actress headshot — a woman with long dark hair photographed in a cinematic style against a deep black studio background"
             fill
-            sizes="50vw"
+            sizes="(max-width: 900px) 100vw, 50vw"
             className={styles.heroImage}
             priority
           />

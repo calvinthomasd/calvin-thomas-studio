@@ -1,4 +1,4 @@
-import Image from 'next/image'
+import Photo from './Photo'
 import styles from './AboutHero.module.css'
 
 export default function AboutHero() {
@@ -14,7 +14,7 @@ export default function AboutHero() {
         </p>
       </div>
       <div className={styles.imageWrap}>
-        <Image
+        <Photo
           src="/additional-images/toronto-headshot-photographer-team-calvin-gabi.jpg"
           alt="Calvin and Gabriella, Toronto headshot photographers and founders of Calvin Thomas Studio, photographed together in black and white against a soft grey background"
           fill

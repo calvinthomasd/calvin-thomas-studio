@@ -1,6 +1,6 @@
 'use client'
 
-import Image from 'next/image'
+import Photo from './Photo'
 import { useEffect, useRef } from 'react'
 import styles from './Gallery.module.css'
 
@@ -59,7 +59,7 @@ export default function Gallery() {
                 className={styles.imageWrapper}
                 style={{ '--delay': `${colIndex * 0.07 + rowIndex * 0.11}s` } as React.CSSProperties}
               >
-                <Image
+                <Photo
                   src={img.src}
                   alt={img.alt}
                   fill

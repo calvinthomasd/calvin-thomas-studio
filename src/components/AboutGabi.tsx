@@ -1,4 +1,4 @@
-import Image from 'next/image'
+import Photo from './Photo'
 import styles from './AboutGabi.module.css'
 
 export default function AboutGabi() {
@@ -16,7 +16,7 @@ export default function AboutGabi() {
         </p>
       </div>
       <div className={styles.imageWrap}>
-        <Image
+        <Photo
           src="/additional-images/gabi-pirraglia-professional-headshots.jpg"
           alt="Gabriella Pirraglia, associate photographer at Calvin Thomas Studio, wearing a black top with arms crossed and a warm expression against a moody grey-green studio background"
           fill

@@ -1,4 +1,4 @@
-import Image from 'next/image'
+import Photo from './Photo'
 import Link from 'next/link'
 import styles from './PricingDirectory.module.css'
 
@@ -44,7 +44,7 @@ export default function PricingDirectory() {
         {items.map(({ index, label, description, href, photo, alt }) => (
           <Link key={index} href={href} className={styles.card}>
             <div className={styles.imageWrap}>
-              <Image
+              <Photo
                 src={photo}
                 alt={alt}
                 fill

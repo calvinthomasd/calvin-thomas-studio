@@ -1,4 +1,4 @@
-import Image from 'next/image'
+import Photo from './Photo'
 import styles from './ActorHero.module.css'
 
 export default function ActorHero() {
@@ -14,7 +14,7 @@ export default function ActorHero() {
         </p>
       </div>
       <div className={styles.imageWrap}>
-        <Image
+        <Photo
           src="/actor-gallery/toronto-actor-headshot-confident-expression.jpg"
           alt="Toronto actor headshot of a young man with curly dark hair and blue eyes, resting his hand against his cheek with a thoughtful, cinematic expression against a rich warm amber background"
           fill

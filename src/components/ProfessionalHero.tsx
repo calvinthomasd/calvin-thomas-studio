@@ -1,4 +1,4 @@
-import Image from 'next/image'
+import Photo from './Photo'
 import styles from './ProfessionalHero.module.css'
 
 export default function ProfessionalHero() {
@@ -14,7 +14,7 @@ export default function ProfessionalHero() {
         </p>
       </div>
       <div className={styles.imageWrap}>
-        <Image
+        <Photo
           src="/professional-gallery/corporate-team-headshot-toronto-studio-group.jpg"
           alt="Toronto professional headshot of a woman with long dark hair wearing a black top, resting her chin on her hand with gold rings and red nails, with a composed and confident expression against a dark teal studio background"
           fill

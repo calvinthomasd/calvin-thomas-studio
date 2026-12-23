@@ -1,4 +1,4 @@
-import Image from 'next/image'
+import Photo from './Photo'
 import Link from 'next/link'
 import styles from './Portfolios.module.css'
 
@@ -41,7 +41,7 @@ export default function Portfolios() {
         {items.map(({ index, label, description, href, photo, alt, overlay }) => (
           <Link key={index} href={href} className={`${styles.card} ${overlay ? styles.cardOverlay : ''}`}>
             <div className={styles.imageWrap}>
-              <Image
+              <Photo
                 src={photo}
                 alt={alt}
                 fill

@@ -1,11 +1,11 @@
-import Image from 'next/image'
+import Photo from './Photo'
 import styles from './AboutCalvin.module.css'
 
 export default function AboutCalvin() {
   return (
     <section className={styles.section}>
       <div className={styles.imageWrap}>
-        <Image
+        <Photo
           src="/additional-images/calvin-thomas-profession-headshots.jpg"
           alt="Calvin Thomas, Toronto headshot photographer and filmmaker, wearing an olive shirt and a relaxed smile against a soft grey background"
           fill

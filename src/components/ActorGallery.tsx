@@ -1,6 +1,6 @@
 'use client'
 
-import Image from 'next/image'
+import Photo from './Photo'
 import { useEffect, useRef, useState, useCallback } from 'react'
 import styles from './ActorGallery.module.css'
 
@@ -338,7 +338,7 @@ export default function ActorGallery() {
               ref={(el) => { itemRefs.current[i] = el }}
               onClick={() => setLightboxIndex(i)}
             >
-              <Image
+              <Photo
                 src={img.src}
                 alt={img.alt}
                 fill
@@ -356,7 +356,7 @@ export default function ActorGallery() {
           <button className={styles.lbPrev} onClick={(e) => { e.stopPropagation(); prev() }} aria-label="Previous">&#8592;</button>
 
           <div className={styles.lbImageWrap} onClick={(e) => e.stopPropagation()}>
-            <Image
+            <Photo
               src={images[lightboxIndex].src}
               alt={images[lightboxIndex].alt}
               fill
