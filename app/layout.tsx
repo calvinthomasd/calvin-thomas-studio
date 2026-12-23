@@ -12,6 +12,8 @@ const inter = Inter({
   subsets: ['latin'],
   weight: ['300', '400', '500', '700', '800'],
   display: 'swap',
+  // Barely used at the top of a page, so don't let it compete with the main photo.
+  preload: false,
 })
 
 const interTight = Inter_Tight({
