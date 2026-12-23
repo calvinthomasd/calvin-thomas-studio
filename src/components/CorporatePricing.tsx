@@ -9,7 +9,7 @@ export default function CorporatePricing() {
       {/* Hero */}
       <section className={styles.altHeroSection}>
         <div className={styles.altHeroLeft}>
-          <p className={styles.altLabel}>In Office Company Headshot Photography</p>
+          <p className={styles.altLabel}>In-Office Company Headshot Photography</p>
           <h1 className={styles.altHeroHeading}>
             CORPORATE &amp; TEAM HEADSHOTS<span className={styles.dot}>.</span>
           </h1>
@@ -72,7 +72,7 @@ export default function CorporatePricing() {
         <div className={styles.altBody}>
           <p className={styles.altBodyLabel}>Aesthetic</p>
           <div className={styles.altBodyText}>
-            <p>A lot of business photography still looks like it was taken in 2005. Harsh lighting, forced smiles, and dated looking backdrops. We take a different approach. Our portraits are modern, bright, and approachable. Beyond the technical, we take the time to connect with every person in front of the camera, making them laugh, keeping things loose, and capturing the kind of genuine expressions that makes people feel like themselves.</p>
+            <p>A lot of business photography still looks like it was taken in 2005. Harsh lighting, forced smiles, and dated-looking backdrops. We take a different approach. Our portraits are modern, bright, and approachable. Beyond the technical, we take the time to connect with every person in front of the camera, making them laugh, keeping things loose, and capturing the kind of genuine expressions that make people feel like themselves.</p>
             <ol className={styles.numberedList}>
               <li className={styles.numberedItem}>
                 <span className={styles.numberedIndex}>[01]</span>
@@ -344,7 +344,7 @@ export default function CorporatePricing() {
                 { src: '/corp-logos/Osler,_Hoskin_&_Harcourt_Logo.svg.png', alt: 'Osler Hoskin & Harcourt', w: 3840, h: 1079 },
                 { src: '/corp-logos/CIBC_logo_2021.svg.png',               alt: 'CIBC',                   w: 1280, h: 325  },
                 { src: '/corp-logos/BCG_MONOGRAM.png',                     alt: 'BCG',                    w: 801,  h: 321  },
-                { src: '/corp-logos/aird-berlis-logo.png',                 alt: 'Aird Berlis',            w: 336,  h: 85   },
+                { src: '/corp-logos/aird-berlis-logo.png',                 alt: 'Aird & Berlis',          w: 336,  h: 85   },
                 { src: '/corp-logos/StrategyCorp-Logo-e1573222091350.png', alt: 'StrategyCorp',           w: 771,  h: 587,  displayH: 70 },
                 { src: '/corp-logos/ay_logos_black-1.png.webp',            alt: 'Avison Young',           w: 700,  h: 426,  displayH: 60 },
                 { src: '/corp-logos/0348_637551846516900837.png',          alt: 'Torkin Manes',           w: 1000, h: 600,  displayH: 100 },

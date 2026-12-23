@@ -37,7 +37,7 @@ export default function PricingDirectory() {
         <h1 className={styles.heading}>
           CHOOSE YOUR SESSION<span className={styles.dot}>.</span>
         </h1>
-        <p className={styles.subheading}>Every headshot session is a little different. Below you&apos;ll find pricing and packages for actors, professionals, and corporate teams. Each one designed around the kind of photos you need and the experience you want.</p>
+        <p className={styles.subheading}>Every headshot session is a little different. Below you&apos;ll find pricing and packages for actors and professionals. Booking for a team? We&apos;ll put together a custom quote. Each session is designed around the kind of photos you need and the experience you want.</p>
       </div>
 
       <div className={styles.grid}>

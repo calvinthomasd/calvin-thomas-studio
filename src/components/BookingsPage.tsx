@@ -58,7 +58,7 @@ export default function BookingsPage() {
         <div className={styles.altBody}>
           <p className={styles.altBodyLabel}>Get in Touch</p>
           <div className={styles.altBodyText}>
-            <p>Everyone&apos;s photography needs are unique. Send us a quick message and let us know a bit about yourself and the type of headshot you&apos;re looking for. We&apos;ll get back to you within one business day.</p>
+            <p>Everyone&apos;s photography needs are unique. Send us a quick message and let us know a bit about yourself and the type of headshot you&apos;re looking for. We&apos;ll get back to you within 24 hours.</p>
             <a href="mailto:info@calvinthomas.ca" className={styles.email}>
               info@calvinthomas.ca
             </a>

@@ -4,7 +4,7 @@ import styles from './ReviewBanner.module.css'
 export default function ReviewBanner() {
   return (
     <section className={styles.banner}>
-      <p className={styles.label}>Toronto&apos;s best rated headshot studio</p>
+      <p className={styles.label}>Toronto&apos;s best-rated headshot studio</p>
       <h2 className={styles.heading}>
         <span>520+&nbsp;<span className={styles.accent}>5-Star</span></span>
         <span className={styles.bottomRow}>
