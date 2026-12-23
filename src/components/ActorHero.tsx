@@ -21,6 +21,7 @@ export default function ActorHero() {
           sizes="(max-width: 768px) 100vw, 55vw"
           className={styles.image}
           priority
+          fetchPriority="high"
         />
       </div>
     </section>

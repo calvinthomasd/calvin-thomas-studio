@@ -21,6 +21,7 @@ export default function ProfessionalHero() {
           sizes="(max-width: 768px) 100vw, 45vw"
           className={styles.image}
           priority
+          fetchPriority="high"
         />
       </div>
     </section>
