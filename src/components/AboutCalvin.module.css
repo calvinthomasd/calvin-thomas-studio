@@ -48,6 +48,10 @@
   margin: 0 0 20px;
 }
 
+.bio em {
+  font-family: var(--font-playfair-italic);
+}
+
 .bio:last-child {
   margin-bottom: 0;
 }

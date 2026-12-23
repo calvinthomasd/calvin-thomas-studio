@@ -33,9 +33,18 @@ const anton = Anton({
 const playfair = Playfair_Display({
   variable: '--font-playfair',
   subsets: ['latin'],
-  style: ['normal', 'italic'],
   weight: ['400', '700'],
   display: 'swap',
+})
+
+// Only used for film titles on the About page, so it isn't preloaded.
+const playfairItalic = Playfair_Display({
+  variable: '--font-playfair-italic',
+  subsets: ['latin'],
+  style: ['italic'],
+  weight: ['400', '700'],
+  display: 'swap',
+  preload: false,
 })
 
 
@@ -100,7 +109,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className={`${inter.variable} ${interTight.variable} ${playfair.variable} ${anton.variable} antialiased`}>
+      <body className={`${inter.variable} ${interTight.variable} ${playfair.variable} ${playfairItalic.variable} ${anton.variable} antialiased`}>
           <Nav />
           {children}
           <Footer />
