@@ -4,17 +4,17 @@ import AboutGabi from '@/components/AboutGabi'
 import BookingActions from '@/components/BookingActions'
 
 export const metadata = {
-  title: 'About',
-  description: 'Meet Calvin and Gabriella — Toronto-based photographers behind Calvin Thomas Studio, specializing in natural, modern headshots and portraits.',
+  title: { absolute: 'Calvin Thomas & Gabriella Pirraglia | Toronto Photographers' },
+  description: 'Meet Calvin Thomas and Gabriella Pirraglia, the Toronto photographers behind Calvin Thomas Studio. Natural, modern headshots and relaxed, fun sessions.',
   openGraph: {
-    title: 'About | Calvin Thomas Studio',
-    description: 'Meet Calvin and Gabriella — Toronto-based photographers behind Calvin Thomas Studio, specializing in natural, modern headshots and portraits.',
+    title: 'Calvin Thomas & Gabriella Pirraglia | Toronto Photographers',
+    description: 'Meet Calvin Thomas and Gabriella Pirraglia, the Toronto photographers behind Calvin Thomas Studio. Natural, modern headshots and relaxed, fun sessions.',
     images: [{ url: '/og-image.jpg', width: 1200, height: 630, alt: 'Calvin Thomas Studio' }],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'About | Calvin Thomas Studio',
-    description: 'Meet Calvin and Gabriella — Toronto-based photographers behind Calvin Thomas Studio, specializing in natural, modern headshots and portraits.',
+    title: 'Calvin Thomas & Gabriella Pirraglia | Toronto Photographers',
+    description: 'Meet Calvin Thomas and Gabriella Pirraglia, the Toronto photographers behind Calvin Thomas Studio. Natural, modern headshots and relaxed, fun sessions.',
     images: ['/og-image.jpg'],
   },
   alternates: {

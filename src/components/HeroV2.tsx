@@ -6,13 +6,13 @@ export default function HeroV2() {
     <section className={styles.hero}>
 
       <div className={styles.text}>
-        <p className={styles.label}>Headshots &amp; Portraits</p>
         <h1 className={styles.headline}>
-          <span className={styles.headlineWord}>CALVIN</span>
-          <span className={`${styles.headlineWord} ${styles.headlineWordThomas}`}>THOMAS</span>
+          <span className={`${styles.label} ${styles.headlineLabel}`}>Toronto Headshots &amp; Portraits</span>{' '}
+          <span className={styles.headlineWord}>CALVIN</span>{' '}
+          <span className={`${styles.headlineWord} ${styles.headlineWordThomas}`}>THOMAS</span>{' '}
           <span className={styles.headlineWord}>STUDIO<span className={styles.dot}>.</span></span>
         </h1>
-        <p className={styles.label}>Made in Toronto</p>
+        <p className={`${styles.label} ${styles.audience}`}>Actors, Professionals &amp; Teams</p>
       </div>
 
       <div className={styles.photoFrame}>

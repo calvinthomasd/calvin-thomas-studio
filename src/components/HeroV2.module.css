@@ -38,6 +38,17 @@
   margin: 0;
 }
 
+/* The label sits inside the h1, so it resets the big heading's line height */
+.headlineLabel {
+  display: block;
+  line-height: 17px;
+  margin-bottom: 16px;
+}
+
+.audience {
+  line-height: 17px;
+}
+
 .headlineWord {
   display: block;
 }
@@ -124,5 +135,19 @@
 
   .photoFrame {
     display: none;
+  }
+}
+
+/* Keeps the red dot on screen without resizing the name */
+@media (max-width: 411px) {
+  .dot {
+    font-size: 0.6em;
+  }
+}
+
+@media (max-width: 359px) {
+  .headlineLabel,
+  .audience {
+    font-size: 12px;
   }
 }

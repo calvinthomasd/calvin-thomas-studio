@@ -14,21 +14,21 @@ export const metadata: Metadata = {
     absolute: 'Calvin Thomas Studio — Toronto Headshot Photographer',
   },
   description:
-    'Premium headshot and portrait photography in Toronto for actors, business professionals, and corporate teams. Relaxed sessions, real results.',
+    'Headshots that feel real, photos that get you noticed. Natural, modern portraits in Toronto for actors, professionals, and corporate teams.',
   alternates: {
     canonical: '/',
   },
   openGraph: {
     title: 'Calvin Thomas Studio — Toronto Headshot Photographer',
     description:
-      'Headshots that feel real. Photos that get you noticed. Premium portrait photography in Toronto.',
+      'Headshots that feel real, photos that get you noticed. Natural, modern portraits in Toronto for actors, professionals, and corporate teams.',
     images: [{ url: '/og-image.jpg', width: 1200, height: 630, alt: 'Calvin Thomas Studio' }],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Calvin Thomas Studio — Toronto Headshot Photographer',
     description:
-      'Headshots that feel real. Photos that get you noticed. Premium portrait photography in Toronto.',
+      'Headshots that feel real, photos that get you noticed. Natural, modern portraits in Toronto for actors, professionals, and corporate teams.',
     images: ['/og-image.jpg'],
   },
 }
