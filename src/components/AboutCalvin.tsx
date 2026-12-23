@@ -7,7 +7,7 @@ export default function AboutCalvin() {
       <div className={styles.imageWrap}>
         <Photo
           src="/additional-images/calvin-thomas-profession-headshots.jpg"
-          alt="Calvin Thomas, Toronto headshot photographer and filmmaker, wearing an olive shirt and a relaxed smile against a soft grey background"
+          alt="Calvin Thomas in an olive shirt over a black T-shirt, with a relaxed, direct gaze against a soft grey background"
           fill
           sizes="(max-width: 900px) 100vw, 45vw"
           className={styles.image}

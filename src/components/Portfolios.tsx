@@ -9,7 +9,7 @@ const items = [
     description: 'Business, LinkedIn and creative headshots.',
     href: '/professionals/pricing',
     photo: '/professional-gallery/linkedin-headshot-professional-woman-studio.jpg',
-    alt: 'Toronto LinkedIn headshot of a professional woman in a modern studio setting',
+    alt: 'Headshot of a woman with long wavy blonde hair in a grey blazer and white blouse, smiling softly against a grey background',
     overlay: true,
   },
   {
@@ -18,7 +18,7 @@ const items = [
     description: 'Theatrical headshots for casting, agents & auditions.',
     href: '/actors/pricing',
     photo: '/actor-gallery/actor-headshot-short-hair-studio-portrait.jpg',
-    alt: 'Toronto actor headshot of a woman with long dark wavy hair in a soft grey oversized sweater, one hand lightly touching her collarbone, with a quietly intense gaze against a moody dark green-grey background',
+    alt: 'Headshot of a woman with shoulder-length blonde hair and red lips in a black embroidered top against a rust background',
     overlay: true,
   },
   {
@@ -27,7 +27,7 @@ const items = [
     description: 'Group sessions for corporate & creative teams.',
     href: '/teams',
     photo: '/professional-gallery/corporate-headshot-man-beard-modern-studio.jpg',
-    alt: 'Toronto corporate headshot of a bearded man in a modern studio setting',
+    alt: 'Headshot of a man with a full beard and round glasses in a teal blazer and white shirt, smiling softly',
     overlay: true,
   },
 ]

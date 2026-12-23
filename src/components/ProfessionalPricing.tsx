@@ -47,12 +47,12 @@ const faqs = [
 ]
 
 const heroImages = [
-  { src: '/professional-gallery/professional-headshot-woman-blazer-grey-backdrop.jpg', alt: 'Toronto professional headshot of a woman in a tailored blazer against a clean grey studio backdrop' },
-  { src: '/professional-gallery/executive-portrait-polished-toronto-dark.jpg', alt: 'Polished Toronto executive portrait with a commanding and confident presence against a deep dark background' },
-  { src: '/professional-gallery/toronto-corporate-portrait-natural-light.jpg', alt: 'Toronto corporate portrait photographed in warm natural light with a relaxed and approachable expression' },
-  { src: '/professional-gallery/corporate-headshot-man-dark-background-toronto.jpg', alt: 'Toronto corporate headshot of a man against a deep dark studio background with a strong confident expression' },
-  { src: '/professional-gallery/linkedin-headshot-professional-woman-studio.jpg', alt: 'Toronto LinkedIn professional headshot of a woman in business attire against a clean studio background' },
-  { src: '/professional-gallery/business-headshot-woman-warm-smile-studio-light.jpg', alt: 'Toronto business headshot of a woman with a warm natural smile under soft studio lighting' },
+  { src: '/professional-gallery/professional-headshot-woman-blazer-grey-backdrop.jpg', alt: 'Portrait of a woman with long blonde hair in a brown blazer and white top, smiling against a beige background' },
+  { src: '/professional-gallery/executive-portrait-polished-toronto-dark.jpg', alt: 'Portrait of a woman with short blonde hair in a black turtleneck, with a direct gaze against a soft grey background' },
+  { src: '/professional-gallery/toronto-corporate-portrait-natural-light.jpg', alt: 'Portrait of a man with a full beard in a light grey blazer and pale blue shirt, with a serious expression' },
+  { src: '/professional-gallery/corporate-headshot-man-dark-background-toronto.jpg', alt: 'Portrait of a woman with long dark hair in a black ribbed top, looking over her shoulder against a dark green background' },
+  { src: '/professional-gallery/linkedin-headshot-professional-woman-studio.jpg', alt: 'Headshot of a woman with long wavy blonde hair in a grey blazer and white blouse, smiling softly against a grey background' },
+  { src: '/professional-gallery/business-headshot-woman-warm-smile-studio-light.jpg', alt: 'Headshot of a woman with short auburn curls in a red blazer, smiling warmly against a blue-grey background' },
 ]
 
 export default function ProfessionalPricing() {

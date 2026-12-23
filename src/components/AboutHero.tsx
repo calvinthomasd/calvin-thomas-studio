@@ -16,7 +16,7 @@ export default function AboutHero() {
       <div className={styles.imageWrap}>
         <Photo
           src="/additional-images/toronto-headshot-photographer-team-calvin-gabi.jpg"
-          alt="Calvin and Gabriella, Toronto headshot photographers and founders of Calvin Thomas Studio, photographed together in black and white against a soft grey background"
+          alt="Calvin and Gabriella of Calvin Thomas Studio, Toronto headshot photographers, photographed together in black and white against a soft grey background"
           fill
           sizes="(max-width: 900px) 100vw, 45vw"
           className={styles.image}

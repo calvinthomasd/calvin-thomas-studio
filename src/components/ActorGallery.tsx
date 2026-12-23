@@ -15,11 +15,11 @@ const images: { src: string; alt: string }[] = [
   },
    {
     src: '/actor-gallery/toronto-actor-headshot-modern-studio-editorial.jpg',
-    alt: 'Toronto actor headshot modern studio editorial',
+    alt: 'Headshot of a woman with a wavy brown bob and an olive shirt, with a calm gaze against a soft blue-grey background',
   },
   {
     src: '/actor-gallery/actress-headshot-soft-lighting-toronto-portrait.jpg',
-    alt: 'Actress headshot soft lighting Toronto portrait',
+    alt: 'Woman with long auburn hair and bangs in a striped blouse, resting her cheek on her hand in soft window light',
   },
   {
     src: '/actor-gallery/toronto-actress-headshot-commercial-smile.jpg',
@@ -27,23 +27,23 @@ const images: { src: string; alt: string }[] = [
   },
   {
     src: '/actor-gallery/voice-actor-headshot-approachable-look.jpg',
-    alt: 'Voice actor headshot with a warm and approachable expression',
+    alt: 'Headshot of a woman with dark curls in a navy ribbed top, looking over her shoulder against a dark blue background',
   },
   {
     src: '/actor-gallery/actor-gta-headshots-hamilton.jpg',
-    alt: 'Actor GTA headshots Hamilton studio portrait',
+    alt: 'Toronto headshot of a man with wavy brown hair in a green button-up shirt against a rust background',
   },
    {
     src: '/actor-gallery/toronto-actor-headshot-leather-jacket-urban.jpg',
-    alt: 'Toronto actor headshot wearing a leather jacket with an urban, edgy expression',
+    alt: 'Headshot of a man with short curly brown hair in a black leather jacket against a dark blue background',
   },
     {
     src: '/actor-gallery/actor-commercial-headshot-friendly-smile.jpg',
-    alt: 'Actor commercial headshot with a warm and friendly smile',
+    alt: 'Headshot of a man with dark curly hair and light stubble in a dark shirt, smiling slightly against a dark background',
   },
    {
     src: '/actor-gallery/actor-headshot-white-tshirt-clean-backdrop.jpg',
-    alt: 'Actor headshot in a white t-shirt against a clean studio backdrop',
+    alt: 'Portrait of a woman with long blonde hair and bangs in a black sleeveless top, standing against a grey background',
   },
   {
     src: '/actor-gallery/toronto-actor-headshot-natural-light-studio.jpg',
@@ -55,7 +55,7 @@ const images: { src: string; alt: string }[] = [
   },
     {
     src: '/actor-gallery/toronto-headshot-bearded-actor-intense-look.jpg',
-    alt: 'Toronto headshot of a bearded actor with an intense and commanding expression',
+    alt: 'Portrait of a bearded man in a cream sweater, leaning forward on folded arms against a dark background',
   },
   {
     src: '/actor-gallery/toronto-film-actor-headshot-cinematic-tones.jpg',
@@ -63,19 +63,19 @@ const images: { src: string; alt: string }[] = [
   },
    {
     src: '/actor-gallery/actress-headshot-soft-smile-cream-backdrop.jpg',
-    alt: 'Actress headshot with a soft smile against a warm cream backdrop',
+    alt: 'Headshot of a woman with long brown curls in a white top, leaning forward with a direct gaze against a grey background',
   },
   {
     src: '/actor-gallery/theatrical-headshot-dramatic-lighting-dark-backdrop.jpg',
-    alt: 'Theatrical actor headshot of a young man with dark curly hair, wearing a white tank top, with a calm direct gaze against a warm amber-brown backdrop',
+    alt: 'Portrait of a man with dark curly hair in a white tank top, looking off to one side against a rust-brown background',
   },
   {
     src: '/actor-gallery/toronto-theatre-actor-headshot-moody-lighting.jpg',
-    alt: 'Toronto theatre actor headshot of a young woman with long dark wavy hair, resting her chin on her dark-painted hand and gazing directly at the camera with a pensive expression, shot in black and white against a deep dark background',
+    alt: 'Black and white portrait of a woman with long dark wavy hair, resting her chin on her hand against a dark background',
   },
   {
     src: '/actor-gallery/actor-casting-headshot-neutral-expression.jpg',
-    alt: 'Actor casting headshot of a young woman with auburn hair swept back, blue-grey eyes, and gold hoop earrings, wearing a light grey plaid shirt and looking over her shoulder with a calm, neutral expression against a dark moody background',
+    alt: 'Headshot of a woman with a strawberry-blonde bob in a rust-orange ribbed top against a matching rust background',
   },
   {
     src: '/actor-gallery/actress-headshot-soft-studio-light-warm.jpg',
@@ -107,7 +107,7 @@ const images: { src: string; alt: string }[] = [
   },
   {
     src: '/actor-gallery/film-actor-headshot-moody-cinematic-portrait.jpg',
-    alt: 'Film actor headshot of a young man with short dark hair and a neat beard wearing an open navy jacket, with a composed and thoughtful expression against a pale off-white background',
+    alt: 'Headshot of a man with short dark hair and a goatee in an open navy jacket against a pale background',
   },
   {
     src: '/actor-gallery/toronto-performing-artist-headshot-studio.jpg',
@@ -115,7 +115,7 @@ const images: { src: string; alt: string }[] = [
   },
   {
     src: '/actor-gallery/actor-commercial-headshot-friendly-smile-toronto.jpg',
-    alt: 'Toronto commercial actor headshot of a young woman with short wavy auburn hair and bangs, wearing a white sleeveless top and touching her hair with a gentle smile, visible tattoos on her arm against a warm dusty rose background',
+    alt: 'Headshot of a woman with short auburn hair and bangs in a white sleeveless top, touching her hair with a soft smile',
   },
   {
     src: '/actor-gallery/actress-headshot-curly-hair-natural-expression.jpg',
@@ -127,11 +127,11 @@ const images: { src: string; alt: string }[] = [
   },
   {
     src: '/actor-gallery/toronto-theatre-actor-headshot-editorial-style.jpg',
-    alt: 'Toronto theatre actor editorial headshot of a man with vitiligo wearing a mustard yellow button-up shirt, leaning forward with arms folded and a warm engaging smile against a soft off-white background',
+    alt: 'Portrait of a bald man with a beard in a mustard shirt, leaning forward with folded arms and a slight smile',
   },
   {
     src: '/actor-gallery/theatrical-headshot-warm-tones-brown-backdrop.jpg',
-    alt: 'Theatrical headshot of a woman with voluminous dark curly hair wearing a sheer olive floral top, with a direct and expressive gaze against a warm brown studio backdrop',
+    alt: 'Portrait of a woman with long curly auburn hair in a sheer olive blouse, seated against a dark grey background',
   },
   {
     src: '/actor-gallery/toronto-actor-casting-headshot-charcoal-backdrop.jpg',
@@ -139,7 +139,7 @@ const images: { src: string; alt: string }[] = [
   },
   {
     src: '/actor-gallery/actor-headshot-short-hair-studio-portrait.jpg',
-    alt: 'Actor studio headshot of a young woman with shoulder-length blonde hair wearing a black embroidered top and red lips, with a direct and composed gaze against a rich warm amber-brown background',
+    alt: 'Headshot of a woman with shoulder-length blonde hair and red lips in a black embroidered top against a rust background',
   },
   {
     src: '/actor-gallery/actress-theatrical-headshot-long-hair-studio.jpg',
@@ -163,7 +163,7 @@ const images: { src: string; alt: string }[] = [
   },
   {
     src: '/actor-gallery/actress-headshot-hand-to-face-contemplative.jpg',
-    alt: 'Actor headshot of a young man with tousled sandy hair wearing a navy blue button-up shirt and ripped jeans, resting his hand against his neck with a small heart tattoo, with a relaxed contemplative look against a textured grey background',
+    alt: 'Portrait of a man with tousled hair in a navy shirt and ripped jeans, seated with one hand at his neck',
   },
   {
     src: '/actor-gallery/actor-commercial-headshot-black-and-white.jpg',
@@ -175,11 +175,11 @@ const images: { src: string; alt: string }[] = [
   },
   {
     src: '/actor-gallery/toronto-actoress-headshot-natural-expression-light.jpg',
-    alt: 'Toronto actress headshot with a natural expression in soft studio light',
+    alt: 'Headshot of a woman with straight dark hair in a light blue striped shirt, with a calm gaze against a grey background',
   },
   {
     src: '/actor-gallery/theatrical-headshot-actor-arms-crossed-studio.jpg',
-    alt: 'Theatrical actor headshot of a young man with short natural hair, a nose ring, and a small earring, wearing a grey t-shirt, with an intense and focused expression against a dark blue-grey background',
+    alt: 'Close-up headshot of a man with short curly hair and a goatee in a grey T-shirt, with an intense gaze',
   },
   {
     src: '/actor-gallery/toronto-actor-headshot-warm-natural-tones.jpg',
@@ -187,95 +187,95 @@ const images: { src: string; alt: string }[] = [
   },
   {
     src: '/actor-gallery/actress-headshot-dark-background-editorial-toronto.jpg',
-    alt: 'Toronto editorial actress headshot of a young woman with blonde hair swept back and gold hoop earrings, wearing a black tank top, with a calm and striking gaze against a dark teal background',
+    alt: 'Headshot of a woman with blonde hair tied back in a black tank top against a dark teal background',
   },
   {
     src: '/actor-gallery/actress-commercial-headshot-bright-natural-light.jpg',
-    alt: 'Commercial actress headshot in bright natural light with a warm and approachable expression',
+    alt: 'Portrait of a woman with long auburn hair in a dark jacket, seated in a beam of soft light and looking off to one side',
   },
   {
     src: '/actor-gallery/toronto-actor-headshot-three-quarter-profile.jpg',
-    alt: 'Toronto actor headshot in a three-quarter profile angle with a composed and cinematic expression',
+    alt: 'Portrait of a man with dark wavy hair in a burgundy shirt, one hand raised to his face against a dark background',
   },
   {
     src: '/actor-gallery/theatrical-headshot-bearded-actor-intense-look.jpg',
-    alt: 'Theatrical headshot of a bearded actor with an intense and commanding expression against a studio background',
+    alt: 'Headshot of a man with dark curly hair and stubble in a bright blue corduroy shirt, with a relaxed half-smile',
   },
   {
     src: '/actor-gallery/toronto-actor-headshot-natural-expression-light.jpg',
-    alt: 'Toronto actor headshot with a natural expression and soft studio light for a relaxed and authentic look',
+    alt: 'Headshot of a woman with long wavy blonde hair in a sage off-shoulder top against a soft green background',
   },
   {
     src: '/actor-gallery/actress-headshot-blonde-hair-soft-lighting.jpg',
-    alt: 'Actress headshot with blonde hair in soft studio lighting',
+    alt: 'Headshot of a woman with wavy brown hair and blue eyes in a red and blue plaid shirt, smiling softly',
   },
   {
     src: '/actor-gallery/toronto-actor-portfolio-headshot-signature-style.jpg',
-    alt: 'Toronto actor portfolio headshot with a signature cinematic style',
+    alt: 'Toronto headshot of a woman with long dark wavy hair in a black top, with a steady gaze against a dark background',
   },
   {
     src: '/actor-gallery/actor-commercial-headshot-white-sweater-warm.jpg',
-    alt: 'Actor commercial headshot wearing a white sweater with warm studio tones',
+    alt: 'Headshot of a man with short brown hair in a white crew-neck top, smiling slightly against a pale background',
   },
   {
     src: '/actor-gallery/toronto-film-actress-headshot-dramatic-portrait.jpg',
-    alt: 'Toronto film actress headshot with a dramatic and cinematic portrait style',
+    alt: 'Headshot of a woman with long dark hair in a draped red top, smiling softly against a dark blue background',
   },
   {
     src: '/actor-gallery/toronto-actra-actor-photography.jpg',
-    alt: 'Toronto ACTRA actor photography studio headshot',
+    alt: 'Headshot of a man with a shaved head in a denim jacket and dark T-shirt, with a slight smirk and narrowed eyes',
   },
   {
     src: '/actor-gallery/theatrical-headshot-expressive-close-crop.jpg',
-    alt: 'Theatrical headshot expressive close crop studio portrait',
+    alt: 'Close-up headshot of a woman with red hair tied back in a red shirt, with wide eyes and a serious expression',
   },
   {
     src: '/actor-gallery/actor-headshot-studio-soft-tones-editorial.jpg',
-    alt: 'Actress headshot studio soft tones editorial portrait',
+    alt: 'Headshot of a bald man with a short grey beard in a blue blazer and white shirt against a dark teal background',
   },
   {
     src: '/actor-gallery/toronto-actor-headshot-natural-studio-portrait.jpg',
-    alt: 'Toronto actor headshot natural studio portrait',
+    alt: 'Portrait of a woman with long dark wavy hair in a purple satin shirt, looking over her shoulder',
   },
   {
     src: '/actor-gallery/actress-theatrical-headshot-moody-backdrop-toronto.jpg',
-    alt: 'Actress theatrical headshot moody backdrop Toronto',
+    alt: 'Black and white portrait of a man with grey hair in a black turtleneck, smirking with his hand against his face',
   },
   {
     src: '/actor-gallery/actor-casting-headshot-warm-cinematic-light.jpg',
-    alt: 'Actor casting headshot warm cinematic light',
+    alt: 'Portrait of a woman with long brown hair in a dark denim jacket, resting her head on her hand against a dark background',
   },
   {
     src: '/actor-gallery/toronto-actress-headshot-editorial-confident.jpg',
-    alt: 'Toronto actress headshot editorial confident',
+    alt: 'Black and white portrait of a person with short dark curls and a nose ring, laughing with one hand on their chest',
   },
   {
     src: '/actor-gallery/actor-headshot-dramatic-portrait-toronto-studio.jpg',
-    alt: 'Actor headshot dramatic portrait Toronto studio',
+    alt: 'Headshot of a person with short curly brown hair and blue eyes in a dark jacket over a navy T-shirt',
   },
   {
     src: '/actor-gallery/toronto-actress-commercial-headshot-bright-natural.jpg',
-    alt: 'Toronto actress commercial headshot bright natural',
+    alt: 'Portrait of a woman with short auburn hair in a sheer dotted black blouse, leaning forward against a dark grey background',
   },
   {
     src: '/actor-gallery/theatrical-actor-headshot-close-crop-expressive.jpg',
-    alt: 'Theatrical actor headshot close crop expressive',
+    alt: 'Portrait of a person with short dark hair in a white shirt and striped brown tie, hands on hips',
   },
   {
     src: '/actor-gallery/toronto-actor-headshot-warm-studio-confident.jpg',
-    alt: 'Toronto actor headshot warm studio confident',
+    alt: 'Portrait of a woman in a bright blue sweater, smiling behind both hands against a grey background',
   },
   {
     src: '/actor-gallery/theatrical-headshot-actress-dramatic-close-crop.jpg',
-    alt: 'Theatrical headshot actress dramatic close crop',
+    alt: 'Headshot of a woman with short wavy red hair in a black top, with a slight smile against a grey background',
   },
   {
     src: '/actor-gallery/actor-casting-headshot-natural-expression-toronto.jpg',
-    alt: 'Actor casting headshot natural expression Toronto',
+    alt: 'Headshot of a woman with long dark hair in a white off-shoulder top against a dark background',
   },
   {
     src: '/actor-gallery/toronto-actor-headshot-studio-natural-warm-tones.jpg',
-    alt: 'Toronto actor headshot studio natural warm tones',
+    alt: 'Portrait of a man in a cream ribbed T-shirt, smiling softly with his cheek resting on his hand',
   },
 ]
 

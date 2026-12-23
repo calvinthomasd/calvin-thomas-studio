@@ -16,15 +16,15 @@ export default function CorporatePricing() {
         </div>
         <div className={styles.altHeroGallery}>
           {[
-            { src: '/corp-gallery/corporate-headshot-man-tie-formal-dark-backdrop.jpg', alt: 'Corporate headshot man tie formal dark backdrop' },
-            { src: '/corp-gallery/toronto-executive-headshot-woman-editorial-warm.jpg', alt: 'Toronto executive headshot woman editorial warm' },
-            { src: '/corp-gallery/corporate-headshot-man-open-collar-modern.jpg', alt: 'Corporate headshot man open collar modern' },
-            { src: '/corp-gallery/headshot-portrait-neutral-background.jpg', alt: 'Professional portrait neutral background' },
-            { src: '/corp-gallery/executive-portrait-man-charcoal-blazer-studio.jpg', alt: 'Executive portrait man charcoal blazer studio' },
-            { src: '/corp-gallery/headshot-woman-confident-expression.jpg', alt: 'Corporate headshot woman confident expression' },
-            { src: '/corp-gallery/legal-team-professional-headshots-polished.jpg', alt: 'Legal team professional headshots polished' },
-            { src: '/corp-gallery/executive-headshot-man-navy-suit-clean-backdrop.jpg', alt: 'Executive headshot man navy suit clean backdrop' },
-            { src: '/corp-gallery/headshot-white-background-studio-toronto.jpg', alt: 'Toronto studio headshot white background' },
+            { src: '/corp-gallery/corporate-headshot-man-tie-formal-dark-backdrop.jpg', alt: 'Headshot of a bearded man in a navy suit and black tie, with a composed expression against a dark grey background' },
+            { src: '/corp-gallery/toronto-executive-headshot-woman-editorial-warm.jpg', alt: 'Headshot of a woman with long curly grey hair and blue glasses in a navy cardigan, smiling against a pale blue background' },
+            { src: '/corp-gallery/corporate-headshot-man-open-collar-modern.jpg', alt: 'Headshot of a woman with long grey hair in a dark green jacket, smiling against a pale blue-grey background' },
+            { src: '/corp-gallery/headshot-portrait-neutral-background.jpg', alt: 'Headshot of a woman with long brown hair in a taupe blazer and white top, smiling against a beige background' },
+            { src: '/corp-gallery/executive-portrait-man-charcoal-blazer-studio.jpg', alt: 'Headshot of a man with dark hair and glasses in a navy suit and teal tie, smiling against a dark grey background' },
+            { src: '/corp-gallery/headshot-woman-confident-expression.jpg', alt: 'Headshot of a woman with long red hair in a green satin blouse, smiling against a beige background' },
+            { src: '/corp-gallery/legal-team-professional-headshots-polished.jpg', alt: 'Headshot of a woman with shoulder-length dark hair in a dark green sweater and gold pendant, smiling' },
+            { src: '/corp-gallery/executive-headshot-man-navy-suit-clean-backdrop.jpg', alt: 'Headshot of a man in a navy suit, light blue shirt and striped tie, smiling against a pale blue-grey background' },
+            { src: '/corp-gallery/headshot-white-background-studio-toronto.jpg', alt: 'Toronto headshot of a man with glasses in a blue suit and plaid tie, smiling softly against a light grey background' },
           ].map((img, i) => (
             <div key={i} className={styles.altGalleryItem}>
               <Photo src={img.src} alt={img.alt} fill sizes="(max-width: 900px) 33vw, 17vw" className={styles.image} />
@@ -51,12 +51,12 @@ export default function CorporatePricing() {
       {/* Team gallery */}
       <section className={styles.teamGallery}>
         {[
-          { src: '/corp-gallery/toronto-corporate-team-headshots-modern-office.jpg', alt: 'Toronto corporate team headshots modern office' },
-          { src: '/corp-gallery/law-firm-team-headshots-professional-studio.jpg',    alt: 'Law firm team headshots professional studio' },
-          { src: '/corp-gallery/startup-team-headshots-toronto-casual-approachable.jpg', alt: 'Startup team headshots Toronto casual' },
-          { src: '/corp-gallery/corporate-executive-group-portrait-toronto.jpg',     alt: 'Corporate executive group portrait Toronto' },
-          { src: '/corp-gallery/legal-team-professional-headshots-polished.jpg',     alt: 'Legal team professional headshots polished' },
-          { src: '/corp-gallery/toronto-startup-founders-headshot-editorial.jpg',    alt: 'Toronto startup founders headshot editorial' },
+          { src: '/corp-gallery/toronto-corporate-team-headshots-modern-office.jpg', alt: 'Headshot of a woman with long dark hair in a black top and beaded necklace, smiling against a pale blue-grey background' },
+          { src: '/corp-gallery/law-firm-team-headshots-professional-studio.jpg',    alt: 'Headshot of a woman with long straight dark hair in a black top and cardigan, smiling broadly' },
+          { src: '/corp-gallery/startup-team-headshots-toronto-casual-approachable.jpg', alt: 'Headshot of a man with dark wavy hair and a moustache in a navy quarter-zip sweater, smiling broadly' },
+          { src: '/corp-gallery/corporate-executive-group-portrait-toronto.jpg',     alt: 'Headshot of a woman with long dark hair in a pale grey cardigan and white top, smiling' },
+          { src: '/corp-gallery/legal-team-professional-headshots-polished.jpg',     alt: 'Headshot of a woman with shoulder-length dark hair in a dark green sweater and gold pendant, smiling' },
+          { src: '/corp-gallery/toronto-startup-founders-headshot-editorial.jpg',    alt: 'Headshot of a woman with her hair pulled back in a white blouse, smiling against a pale blue-grey background' },
         ].map((img, i) => (
           <div key={i} className={styles.teamGalleryItem}>
             <Photo src={img.src} alt={img.alt} fill sizes="(max-width: 768px) 50vw, 17vw" className={styles.teamGalleryImage} />
@@ -124,18 +124,18 @@ export default function CorporatePricing() {
       {/* Team gallery 2 — 12 images */}
       <section className={styles.teamGallery}>
         {[
-          { src: '/corp-gallery/toronto-corporate-headshot-woman-pearl-earrings-polished.jpg', alt: 'Toronto corporate headshot woman pearl earrings polished' },
-          { src: '/corp-gallery/executive-portrait-man-charcoal-blazer-studio.jpg', alt: 'Executive portrait man charcoal blazer studio' },
-          { src: '/corp-gallery/professional-headshot-woman-glasses-approachable-toronto.jpg', alt: 'Professional headshot woman glasses approachable Toronto' },
-          { src: '/corp-gallery/corporate-headshot-man-white-shirt-minimal-backdrop.jpg', alt: 'Corporate headshot man white shirt minimal backdrop' },
-          { src: '/corp-gallery/toronto-business-headshot-woman-side-profile-elegant.jpg', alt: 'Toronto business headshot woman side profile elegant' },
-          { src: '/corp-gallery/executive-headshot-man-confident-smile-warm-light.jpg', alt: 'Executive headshot man confident smile warm light' },
-          { src: '/corp-gallery/professional-portrait-woman-black-blazer-toronto-studio.jpg', alt: 'Professional portrait woman black blazer Toronto studio' },
-          { src: '/corp-gallery/corporate-headshot-man-beard-modern-professional.jpg', alt: 'Corporate headshot man beard modern professional' },
-          { src: '/corp-gallery/toronto-executive-headshot-woman-cream-blouse-natural.jpg', alt: 'Toronto executive headshot woman cream blouse natural' },
-          { src: '/corp-gallery/business-portrait-man-three-quarter-studio-light.jpg', alt: 'Business portrait man three quarter studio light' },
-          { src: '/corp-gallery/professional-headshot-woman-relaxed-expression-toronto.jpg', alt: 'Professional headshot woman relaxed expression Toronto' },
-          { src: '/corp-gallery/corporate-headshot-man-tie-formal-dark-backdrop.jpg', alt: 'Corporate headshot man tie formal dark backdrop' },
+          { src: '/corp-gallery/toronto-corporate-headshot-woman-pearl-earrings-polished.jpg', alt: 'Headshot of a woman with long dark wavy hair in a camel blazer and dark top, smiling softly against a dark background' },
+          { src: '/corp-gallery/executive-portrait-man-charcoal-blazer-studio.jpg', alt: 'Headshot of a man with dark hair and glasses in a navy suit and teal tie, smiling against a dark grey background' },
+          { src: '/corp-gallery/professional-headshot-woman-glasses-approachable-toronto.jpg', alt: 'Headshot of a woman with long brown hair and round glasses in a burgundy blazer, smiling against a dark grey background' },
+          { src: '/corp-gallery/corporate-headshot-man-white-shirt-minimal-backdrop.jpg', alt: 'Headshot of a man in a grey checked blazer, white shirt and burgundy dotted tie, smiling against a grey background' },
+          { src: '/corp-gallery/toronto-business-headshot-woman-side-profile-elegant.jpg', alt: 'Toronto headshot of a woman with long dark wavy hair in a grey blazer and white top, smiling at the camera' },
+          { src: '/corp-gallery/executive-headshot-man-confident-smile-warm-light.jpg', alt: 'Headshot of a woman with long strawberry-blonde hair in a lilac blazer, smiling against a dark grey background' },
+          { src: '/corp-gallery/professional-portrait-woman-black-blazer-toronto-studio.jpg', alt: 'Headshot of a woman with long brown hair in a black blazer and pale top, smiling against a dark grey background' },
+          { src: '/corp-gallery/corporate-headshot-man-beard-modern-professional.jpg', alt: 'Headshot of a woman with straight dark hair in a light grey blazer, smiling with her arms crossed' },
+          { src: '/corp-gallery/toronto-executive-headshot-woman-cream-blouse-natural.jpg', alt: 'Headshot of a man with short brown hair in a navy suit and patterned tie, smiling softly against a dark grey background' },
+          { src: '/corp-gallery/business-portrait-man-three-quarter-studio-light.jpg', alt: 'Headshot of a man with short curly hair and a goatee in a grey suit and dark tie, smiling broadly' },
+          { src: '/corp-gallery/professional-headshot-woman-relaxed-expression-toronto.jpg', alt: 'Headshot of a woman with long dark hair in a black blazer and bold blue-grey necklace, smiling' },
+          { src: '/corp-gallery/corporate-headshot-man-tie-formal-dark-backdrop.jpg', alt: 'Headshot of a bearded man in a navy suit and black tie, with a composed expression against a dark grey background' },
         ].map((img, i) => (
           <div key={i} className={styles.teamGalleryItem}>
             <Photo src={img.src} alt={img.alt} fill sizes="(max-width: 768px) 50vw, 17vw" className={styles.teamGalleryImage} />
@@ -189,12 +189,12 @@ export default function CorporatePricing() {
       {/* Team gallery 3 — 6 images */}
       <section className={styles.teamGallery}>
         {[
-          { src: '/corp-gallery/toronto-corporate-headshot-woman-confident-studio.jpg', alt: 'Toronto corporate headshot woman confident studio' },
-          { src: '/corp-gallery/executive-headshot-man-navy-suit-clean-backdrop.jpg', alt: 'Executive headshot man navy suit clean backdrop' },
-          { src: '/corp-gallery/professional-portrait-woman-natural-light-toronto.jpg', alt: 'Professional portrait woman natural light Toronto' },
-          { src: '/corp-gallery/corporate-headshot-man-open-collar-modern.jpg', alt: 'Corporate headshot man open collar modern' },
-          { src: '/corp-gallery/toronto-executive-headshot-woman-editorial-warm.jpg', alt: 'Toronto executive headshot woman editorial warm' },
-          { src: '/corp-gallery/business-professional-headshot-man-grey-background.jpg', alt: 'Business professional headshot man grey background' },
+          { src: '/corp-gallery/toronto-corporate-headshot-woman-confident-studio.jpg', alt: 'Headshot of a man with short dark hair and stubble in a navy suit and patterned blue tie, smiling' },
+          { src: '/corp-gallery/executive-headshot-man-navy-suit-clean-backdrop.jpg', alt: 'Headshot of a man in a navy suit, light blue shirt and striped tie, smiling against a pale blue-grey background' },
+          { src: '/corp-gallery/professional-portrait-woman-natural-light-toronto.jpg', alt: 'Headshot of a man with round blue glasses in a dark suit and striped blue tie, smiling against a pale background' },
+          { src: '/corp-gallery/corporate-headshot-man-open-collar-modern.jpg', alt: 'Headshot of a woman with long grey hair in a dark green jacket, smiling against a pale blue-grey background' },
+          { src: '/corp-gallery/toronto-executive-headshot-woman-editorial-warm.jpg', alt: 'Headshot of a woman with long curly grey hair and blue glasses in a navy cardigan, smiling against a pale blue background' },
+          { src: '/corp-gallery/business-professional-headshot-man-grey-background.jpg', alt: 'Headshot of a woman with long black hair and large round earrings in a pale turtleneck and black vest, smiling' },
         ].map((img, i) => (
           <div key={i} className={styles.teamGalleryItem}>
             <Photo src={img.src} alt={img.alt} fill sizes="(max-width: 768px) 50vw, 17vw" className={styles.teamGalleryImage} />
@@ -311,18 +311,18 @@ export default function CorporatePricing() {
       {/* Team gallery 4 */}
       <section className={styles.teamGallery}>
         {[
-          { src: '/corp-gallery/professional-headshot-woman-warm-smile-natural-light.jpg', alt: 'Professional headshot woman warm smile natural light' },
-          { src: '/corp-gallery/executive-headshot-man-silver-hair-distinguished.jpg', alt: 'Executive headshot man silver hair distinguished' },
-          { src: '/corp-gallery/toronto-executive-headshot-woman-short-hair-modern.jpg', alt: 'Toronto executive headshot woman short hair modern' },
-          { src: '/corp-gallery/corporate-headshot-man-turtleneck-editorial-toronto.jpg', alt: 'Corporate headshot man turtleneck editorial Toronto' },
-          { src: '/corp-gallery/professional-headshot-woman-red-blazer-bold-toronto.jpg', alt: 'Professional headshot woman red blazer bold Toronto' },
-          { src: '/corp-gallery/toronto-corporate-headshot-man-clean-crop-studio-light.jpg', alt: 'Toronto corporate headshot man clean crop studio light' },
-          { src: '/corp-gallery/toronto-business-portrait-woman-statement-necklace.jpg', alt: 'Toronto business portrait woman statement necklace' },
-          { src: '/corp-gallery/corporate-portrait-man-casual-blazer-relaxed-studio.jpg', alt: 'Corporate portrait man casual blazer relaxed studio' },
-          { src: '/corp-gallery/toronto-corporate-headshot-woman-layered-blazer-studio.jpg', alt: 'Toronto corporate headshot woman layered blazer studio' },
-          { src: '/corp-gallery/business-headshot-man-patterned-shirt-approachable.jpg', alt: 'Business headshot man patterned shirt approachable' },
-          { src: '/corp-gallery/professional-portrait-woman-dark-background-cinematic.jpg', alt: 'Professional portrait woman dark background cinematic' },
-          { src: '/corp-gallery/executive-portrait-man-slim-fit-suit-confident.jpg', alt: 'Executive portrait man slim fit suit confident' },
+          { src: '/corp-gallery/professional-headshot-woman-warm-smile-natural-light.jpg', alt: 'Headshot of a woman with long black hair in a black blazer and white top, smiling against a blue-grey background' },
+          { src: '/corp-gallery/executive-headshot-man-silver-hair-distinguished.jpg', alt: 'Headshot of a woman with long brown hair in a burgundy top and fine gold necklace, smiling' },
+          { src: '/corp-gallery/toronto-executive-headshot-woman-short-hair-modern.jpg', alt: 'Headshot of a man with short black hair and glasses in a navy suit and pale blue tie, with a composed expression' },
+          { src: '/corp-gallery/corporate-headshot-man-turtleneck-editorial-toronto.jpg', alt: 'Headshot of a woman with long blonde hair tied back in a black blazer and cream blouse, smiling softly' },
+          { src: '/corp-gallery/professional-headshot-woman-red-blazer-bold-toronto.jpg', alt: 'Toronto headshot of a woman with long dark hair in a navy top, smiling against a blue-grey background' },
+          { src: '/corp-gallery/toronto-corporate-headshot-man-clean-crop-studio-light.jpg', alt: 'Headshot of a man with glasses and a goatee in a grey suit and blue tie, with a calm expression' },
+          { src: '/corp-gallery/toronto-business-portrait-woman-statement-necklace.jpg', alt: 'Headshot of a woman with long dark hair in a black top and jacket, smiling against a blue-grey background' },
+          { src: '/corp-gallery/corporate-portrait-man-casual-blazer-relaxed-studio.jpg', alt: 'Headshot of a man with black glasses in a dark grey suit and silver striped tie, smiling' },
+          { src: '/corp-gallery/toronto-corporate-headshot-woman-layered-blazer-studio.jpg', alt: 'Headshot of a woman with long straight black hair in a grey pinstripe blazer, smiling against a blue-grey background' },
+          { src: '/corp-gallery/business-headshot-man-patterned-shirt-approachable.jpg', alt: 'Headshot of a man with brown hair in a navy suit and navy tie, smiling broadly against a pale grey background' },
+          { src: '/corp-gallery/professional-portrait-woman-dark-background-cinematic.jpg', alt: 'Headshot of a man with a full dark beard in a grey suit and striped tie, with a composed expression' },
+          { src: '/corp-gallery/executive-portrait-man-slim-fit-suit-confident.jpg', alt: 'Headshot of a woman with long blonde hair in a black blazer, smiling against a pale grey background' },
         ].map((img, i) => (
           <div key={i} className={styles.teamGalleryItem}>
             <Photo src={img.src} alt={img.alt} fill sizes="(max-width: 768px) 50vw, 17vw" className={styles.teamGalleryImage} />

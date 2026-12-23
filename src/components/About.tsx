@@ -7,14 +7,14 @@ const items = [
     label: 'The Process.',
     text: "Once we understand your needs, we take care of everything. From lighting decisions, to background suggestions, to posing direction, we ensure you can focus on the one thing that matters: being yourself in front of the camera. No stiff poses and no experience necessary.",
     photo: '/landing-images/corporate-headshot-team-lead-confident-toronto-business.jpg',
-    alt: 'Confident Toronto corporate headshot of a team lead in a professional studio setting',
+    alt: 'Portrait of a woman with long dark hair in a camel blazer and white shirt against a rust background',
   },
   {
     index: '02',
     label: 'The Photos.',
     text: "We're always pushing our style forward by experimenting with lighting, composition, and mood to create headshots that actually stand out. Our goal is to capture the version of you that is honest and confident and in a style that looks modern and uniquely yours.",
     photo: '/actor-gallery/film-actor-headshot-moody-cinematic-portrait.jpg',
-    alt: 'Film actor headshot with a moody and cinematic portrait style',
+    alt: 'Headshot of a man with short dark hair and a goatee in an open navy jacket against a pale background',
   },
   {
     index: '03',

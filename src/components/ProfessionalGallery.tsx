@@ -7,31 +7,31 @@ import styles from './ProfessionalGallery.module.css'
 const images: { src: string; alt: string }[] = [
   {
     src: '/professional-gallery/professional-headshot-woman-blazer-grey-backdrop.jpg',
-    alt: 'Professional headshot of a woman with long blonde hair wearing an olive brown blazer over a white top, smiling warmly against a soft warm beige background',
+    alt: 'Portrait of a woman with long blonde hair in a brown blazer and white top, smiling against a beige background',
   },
   {
     src: '/professional-gallery/executive-portrait-polished-toronto-dark.jpg',
-    alt: 'Polished Toronto executive portrait of a woman with short natural blonde hair wearing a black turtleneck, arms crossed with a ring on her hand, with a direct and self-assured expression against a soft grey background',
+    alt: 'Portrait of a woman with short blonde hair in a black turtleneck, with a direct gaze against a soft grey background',
   },
     {
     src: '/professional-gallery/attorney-headshot-studio-portrait-toronto.jpg',
-    alt: 'Toronto attorney studio headshot with a professional and confident expression',
+    alt: 'Portrait of a man with short dark hair in a navy blazer and white shirt, seated against a grey background',
   },
     {
     src: '/professional-gallery/woman-side-profile-editorial.jpg',
-    alt: 'Editorial side profile portrait of a woman with a clean and polished look',
+    alt: 'Portrait of a woman with long straight black hair in a black tank top, arms folded, with a soft smile',
   },
   {
     src: '/professional-gallery/executive-headshot-woman-blue-blouse-professional.jpg',
-    alt: 'Professional executive headshot of a woman wearing a blue blouse against a studio background',
+    alt: 'Portrait of a woman with wavy red hair and bangs in a denim jacket, laughing and looking off to one side',
   },
   {
     src: '/professional-gallery/linkedin-headshot-professional-woman-studio.jpg',
-    alt: 'LinkedIn professional headshot of a woman with long blonde wavy hair wearing a grey blazer over a white top, smiling warmly against a soft neutral grey studio background',
+    alt: 'Headshot of a woman with long wavy blonde hair in a grey blazer and white blouse, smiling softly against a grey background',
   },
   {
     src: '/professional-gallery/toronto-corporate-portrait-natural-light.jpg',
-    alt: 'Toronto corporate portrait of a man with a full beard wearing a grey suit and open-collar light blue shirt, with a strong and composed expression against a soft warm grey background',
+    alt: 'Portrait of a man with a full beard in a light grey blazer and pale blue shirt, with a serious expression',
   },
   {
     src: '/professional-gallery/executive-headshot-confident-expression-toronto.jpg',
@@ -51,11 +51,11 @@ const images: { src: string; alt: string }[] = [
   },
   {
     src: '/professional-gallery/toronto-business-portrait-modern-studio-light.jpg',
-    alt: 'Toronto business portrait of a man with short dark hair and retro-style gold-framed glasses, wearing a cobalt blue mock-neck sweater, smiling warmly against a dark teal studio background',
+    alt: 'Headshot of a man with dark hair and gold-framed glasses in a bright blue sweater, smiling softly',
   },
   {
     src: '/professional-gallery/corporate-headshot-man-beard-modern-studio.jpg',
-    alt: 'Modern corporate headshot of a man with a full beard wearing a teal blazer over a white button-up shirt and round glasses, smiling confidently against a clean light grey studio background',
+    alt: 'Headshot of a man with a full beard and round glasses in a teal blazer and white shirt, smiling softly',
   },
   {
     src: '/professional-gallery/corporate-headshot-clean-backdrop-woman-blazer.jpg',
@@ -91,7 +91,7 @@ const images: { src: string; alt: string }[] = [
   },
   {
     src: '/professional-gallery/corporate-headshot-man-dark-background-toronto.jpg',
-    alt: 'Corporate headshot of a man with dark hair and a full beard wearing a navy suit with a white shirt and burgundy polka-dot tie, smiling broadly and confidently against a soft grey background',
+    alt: 'Portrait of a woman with long dark hair in a black ribbed top, looking over her shoulder against a dark green background',
   },
   {
     src: '/professional-gallery/executive-headshot-crossed-arms-dark-background.jpg',
@@ -103,67 +103,67 @@ const images: { src: string; alt: string }[] = [
   },
   {
     src: '/professional-gallery/business-headshot-woman-warm-smile-studio-light.jpg',
-    alt: 'Business headshot of a woman with short curly auburn hair wearing a bold red blazer over a black top, smiling warmly and confidently against a soft blue-grey studio background',
+    alt: 'Headshot of a woman with short auburn curls in a red blazer, smiling warmly against a blue-grey background',
   },
   {
     src: '/professional-gallery/lawyer-corporate-headshot-confident.jpg',
-    alt: 'Confident corporate lawyer headshot in a professional studio setting',
+    alt: 'Headshot of a bearded man with blue glasses in a navy blazer and sweater, smiling against a tan background',
   },
   {
     src: '/professional-gallery/toronto-business-portrait-modern-studio.jpg',
-    alt: 'Toronto business portrait in a modern studio setting with a clean professional look',
+    alt: 'Headshot of a man with dark hair and a moustache in a dark green shirt, looking off to one side with a soft smile',
   },
   {
     src: '/professional-gallery/linkedin-profile-headshot-man-charcoal-backdrop.jpg',
-    alt: 'LinkedIn profile headshot of a man against a charcoal backdrop with a professional and confident expression',
+    alt: 'Toronto portrait of a man with glasses and a beard in an olive shirt, seated and smiling against a light grey background',
   },
   {
     src: '/professional-gallery/professional-portrait-woman-leadership-confident.jpg',
-    alt: 'Confident leadership portrait of a woman with a strong and polished professional presence in a studio setting',
+    alt: 'Headshot of a woman with a short auburn bob in a burgundy ruffled blouse against a light grey background',
   },
   {
     src: '/professional-gallery/linkedin-headshot-woman-confident-expression.jpg',
-    alt: 'LinkedIn headshot of a woman with a confident and approachable expression against a clean studio background',
+    alt: 'Headshot of a woman with closely cropped hair and hoop earrings in a white shirt, with a soft smile',
   },
   {
     src: '/professional-gallery/professional-headshot-man-glasses-dark-backdrop.jpg',
-    alt: 'Professional headshot of a man wearing glasses against a dark backdrop with a composed and confident expression',
+    alt: 'Headshot of a man with glasses and a short beard in a brown sweater, smiling against a soft teal background',
   },
   {
     src: '/professional-gallery/toronto-business-headshot-approachable-confident.jpg',
-    alt: 'Toronto business headshot with an approachable and confident expression in a professional studio setting',
+    alt: 'Headshot of a man with short dark hair in a deep purple shirt, smiling softly against a dark green background',
   },
   {
     src: '/professional-gallery/toronto-executive-headshot-signature-professional.jpg',
-    alt: 'Signature Toronto executive headshot with a polished and professional studio look',
+    alt: 'Portrait of a man with short grey hair and a beard in a green hoodie and graphic T-shirt, seated and smiling',
   },
   {
     src: '/professional-gallery/business-headshot-man-black-shirt-studio.jpg',
-    alt: 'Business headshot of a man in a black shirt against a clean studio background',
+    alt: 'Headshot of a woman with long dark hair in a green T-shirt, smiling against a light grey background',
   },
   {
     src: '/professional-gallery/professional-headshot-man-white-shirt-clean-crop.jpg',
-    alt: 'Professional headshot of a man in a white shirt with a clean crop and polished studio look',
+    alt: 'Portrait of a man with glasses in a light blue shirt, seated and smiling against a grey background',
   },
   {
     src: '/landing-images/corporate-headshot-team-lead-confident-toronto-business.jpg',
-    alt: 'Confident Toronto corporate headshot of a team lead in a professional studio setting',
+    alt: 'Portrait of a woman with long dark hair in a camel blazer and white shirt against a rust background',
   },
   {
     src: '/professional-gallery/linkedin-portrait-man-friendly-expression-toronto.jpg',
-    alt: 'Toronto LinkedIn portrait of a man with a friendly and approachable expression',
+    alt: 'Headshot of a man with short dark hair and stubble in a dark T-shirt, with a relaxed half-smile',
   },
   {
     src: '/professional-gallery/corporate-headshot-woman-layered-blazer-warm.jpg',
-    alt: 'Corporate headshot of a woman in a layered blazer with warm studio tones',
+    alt: 'Headshot of a woman with long dark curls in a beige blazer and white top, smiling against a light grey background',
   },
   {
     src: '/professional-gallery/linkedin-headshot-woman-cream-blouse-soft-light.jpg',
-    alt: 'LinkedIn headshot of a woman in a cream blouse with soft flattering studio light',
+    alt: 'Portrait of a woman with long straight light brown hair in a brown sweater, smiling softly in window light',
   },
   {
     src: '/professional-gallery/corporate-headshot-woman-black-white-tones.jpg',
-    alt: 'Corporate headshot of a woman in black and white tones with a clean professional look',
+    alt: 'Black and white portrait of a woman with long blonde hair in a striped sweater, seated and smiling',
   },
   {
     src: '/professional-gallery/toronto-corporate-portrait-natural-light-warm.jpg',
@@ -171,7 +171,7 @@ const images: { src: string; alt: string }[] = [
   },
   {
     src: '/professional-gallery/toronto-professional-headshot-warm-tones-studio.jpg',
-    alt: 'Toronto professional headshot of a man with a shaved head and short beard wearing a navy suit and patterned tie, smiling broadly and confidently against a clean white background',
+    alt: 'Toronto headshot of a man with short dark hair and a beard in a blue suit and floral tie, smiling broadly',
   },
   {
     src: '/professional-gallery/linkedin-headshot-professional-toronto.jpg',
@@ -183,19 +183,19 @@ const images: { src: string; alt: string }[] = [
   },
   {
     src: '/actor-gallery/toronto-linkedin-headshot-woman-professional-studio.jpg',
-    alt: 'Toronto LinkedIn headshot woman professional studio',
+    alt: 'Portrait of a man with dark curly hair and a beard in a denim jacket, looking over his shoulder',
   },
   {
     src: '/actor-gallery/corporate-headshot-man-modern-backdrop-polished.jpg',
-    alt: 'Corporate headshot man modern backdrop polished',
+    alt: 'Portrait of a woman with wavy brown hair in a cream blazer and jeans, seated and laughing',
   },
   {
     src: '/actor-gallery/professional-headshot-woman-confident-natural-toronto.jpg',
-    alt: 'Professional headshot woman confident natural Toronto',
+    alt: 'Portrait of a woman with a sleek bob and blonde front streaks in a yellow plaid blazer, smiling with hands clasped',
   },
   {
     src: '/actor-gallery/executive-portrait-man-clean-studio-approachable.jpg',
-    alt: 'Executive portrait man clean studio approachable',
+    alt: 'Portrait of a woman with long blonde hair in an olive-brown jacket, laughing against a rust background',
   },
 ]
 

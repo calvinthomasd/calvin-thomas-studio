@@ -9,7 +9,7 @@ const items = [
     description: 'Corporate, LinkedIn & business headshots.',
     href: '/professionals/pricing',
     photo: '/professional-gallery/business-headshot-woman-warm-smile-studio-light.jpg',
-    alt: 'Professional headshot of a woman with long blonde hair wearing an olive brown blazer, smiling warmly against a soft warm beige background',
+    alt: 'Headshot of a woman with short auburn curls in a red blazer, smiling warmly against a blue-grey background',
   },
   {
     index: '02',
@@ -17,7 +17,7 @@ const items = [
     description: 'Theatrical headshots for casting, agents & auditions.',
     href: '/actors/pricing',
     photo: '/actor-gallery/actor-commercial-headshot-friendly-smile-toronto.jpg',
-    alt: 'Toronto actor headshot of a young man with curly dark hair and blue eyes, resting his hand against his cheek with a thoughtful, cinematic expression against a rich warm amber background',
+    alt: 'Headshot of a woman with short auburn hair and bangs in a white sleeveless top, touching her hair with a soft smile',
   },
   {
     index: '03',
@@ -25,7 +25,7 @@ const items = [
     description: 'Group sessions for corporate & creative teams.',
     href: '/teams',
     photo: '/landing-images/linkedin-headshot-professional-toronto.jpg',
-    alt: 'Toronto corporate headshot of a man in a navy suit, white dress shirt, black tie, and rectangular glasses, smiling warmly with hands clasped against a dark grey studio background',
+    alt: 'Headshot of a man with short curly hair in a grey checked blazer and white shirt, smiling broadly',
   },
 ]
 

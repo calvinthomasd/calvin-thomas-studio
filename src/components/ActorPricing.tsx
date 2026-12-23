@@ -77,7 +77,7 @@ export default function ActorPricing() {
         <div className={styles.heroImageWrap}>
           <Photo
             src="/actor-gallery/actress-headshot-dark-background-editorial-toronto.jpg"
-            alt="Editorial Toronto actress headshot — a woman with long dark hair photographed in a cinematic style against a deep black studio background"
+            alt="Headshot of a woman with blonde hair tied back in a black tank top against a dark teal background"
             fill
             sizes="(max-width: 900px) 100vw, 50vw"
             className={styles.heroImage}
