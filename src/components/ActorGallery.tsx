@@ -344,7 +344,6 @@ export default function ActorGallery() {
                 fill
                 sizes="(max-width: 768px) 50vw, 340px"
                 loading="lazy"
-                fetchPriority="low"
                 className={styles.image}
               />
             </div>
