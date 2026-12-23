@@ -1,6 +1,3 @@
-'use client'
-
-import { useState } from 'react'
 import styles from './FAQ.module.css'
 
 type FAQItem = { q: string; a: string | React.ReactNode }
@@ -10,33 +7,22 @@ interface FAQProps {
 }
 
 export default function FAQ({ items }: FAQProps) {
-  const [open, setOpen] = useState<number | null>(null)
-
-  const toggle = (i: number) => setOpen(open === i ? null : i)
-
   return (
     <section className={styles.section}>
       <h2 className={styles.heading}>FAQ<span className={styles.dot}>.</span></h2>
 
       <div className={styles.list}>
         {items.map(({ q, a }, i) => (
-          <div key={i} className={styles.item}>
-            <button
-              className={styles.question}
-              onClick={() => toggle(i)}
-              aria-expanded={open === i}
-            >
+          // The shared name lets the browser close one question when another opens
+          <details key={i} name="faq" className={styles.item}>
+            <summary className={styles.question}>
               <span>{q}</span>
-              <span className={styles.icon} aria-hidden="true">
-                {open === i ? '—' : '+'}
-              </span>
-            </button>
-            {open === i && (
-              <div className={styles.answer}>
-                {typeof a === 'string' ? <p>{a}</p> : a}
-              </div>
-            )}
-          </div>
+              <span className={styles.icon} aria-hidden="true" />
+            </summary>
+            <div className={styles.answer}>
+              {typeof a === 'string' ? <p>{a}</p> : a}
+            </div>
+          </details>
         ))}
       </div>
     </section>
