@@ -135,13 +135,17 @@
   justify-content: center;
   opacity: 0;
   transform: translateY(-12px);
-  transition: opacity 0.25s ease, transform 0.25s ease;
+  /* Keeps the closed menu away from keyboards and screen readers, after the fade-out. */
+  visibility: hidden;
+  transition: opacity 0.25s ease, transform 0.25s ease, visibility 0s linear 0.25s;
   pointer-events: none;
 }
 
 .mobileMenuOpen {
   opacity: 1;
   transform: translateY(0);
+  visibility: visible;
+  transition-delay: 0s;
   pointer-events: auto;
 }
 
@@ -173,29 +177,10 @@
 }
 
 /* ─── Responsive ─── */
-@media (max-width: 900px) {
-  .header {
-    padding: 0 1.5rem;
-  }
-
-  .navCenter {
-    gap: 1.25rem;
-  }
-
-  .link {
-    font-size: 12px;
-  }
-
-  .cta {
-    font-size: 0.8125rem;
-  }
-}
-
-@media (max-width: 680px) {
+/* Below 1240px the full menu crowds "Book Now", so the menu button takes over. */
+@media (max-width: 1239px) {
   .header {
     grid-template-columns: 1fr 1fr;
-    background: #ffffff;
-    border-bottom: 1px solid rgba(14, 14, 13, 0.1);
   }
 
   .navCenter {
@@ -208,6 +193,23 @@
 
   .mobileMenu {
     display: flex;
+  }
+}
+
+@media (max-width: 900px) {
+  .header {
+    padding: 0 1.5rem;
+  }
+
+  .cta {
+    font-size: 0.8125rem;
+  }
+}
+
+@media (max-width: 680px) {
+  .header {
+    background: #ffffff;
+    border-bottom: 1px solid rgba(14, 14, 13, 0.1);
   }
 }
 

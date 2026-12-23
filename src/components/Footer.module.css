@@ -171,3 +171,10 @@
     font-size: 12px;
   }
 }
+
+/* Three columns of links are wider than the narrowest phones. */
+@media (max-width: 424px) {
+  .nav {
+    grid-template-columns: repeat(2, auto);
+  }
+}
