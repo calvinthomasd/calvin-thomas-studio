@@ -111,37 +111,140 @@
   to   { opacity: 1; transform: translateY(0); }
 }
 
-/* ─── Responsive ─── */
+/* ─── Phones and tablets: full photo with the name over its lower part ─── */
+.phonePhotos {
+  display: none;
+}
+
 @media (max-width: 900px) {
   .hero {
-    grid-template-columns: 1fr;
-    height: auto;
-    min-height: unset;
+    --vh: calc(100vh - 75px); /* older browsers: allows for their address bar */
+    --hero-h: calc(var(--vh) - 100px); /* the header is 100px tall */
+    /* The desktop logo, scaled. As big as the space under the lowest chin allows: that space
+       grows with the photo, which is as tall as the hero or 1.25 x the screen width. */
+    --name: max(34px, (max(57vw, var(--hero-h) * 0.4836) - 62.4px) / 2.688);
+    --text-h: calc(var(--name) * 2.688 + 44px);
+    --text-w: calc(max(310px, var(--name) * 2.7) + 16px);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    min-height: var(--hero-h);
+    background: #1a1816;
   }
 
-  .text {
-    order: -1;
-    justify-content: flex-start;
-    padding: 48px 16px 32px;
-  }
-
-  .headline {
-    font-size: clamp(80px, 36vw, 140px);
-  }
-
-  .headlineWordThomas {
-    font-size: clamp(66px, 29.8vw, 116px);
+  @supports (height: 100svh) {
+    .hero {
+      --vh: 100svh;
+    }
   }
 
   .photoFrame {
     display: none;
   }
-}
 
-/* Keeps the red dot on screen without resizing the name */
-@media (max-width: 411px) {
-  .dot {
-    font-size: 0.6em;
+  .phonePhotos {
+    display: block;
+    position: absolute;
+    inset: 0;
+    isolation: isolate;
+  }
+
+  .slide {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+  }
+
+  .slidePrevious {
+    opacity: 1;
+    z-index: 1;
+  }
+
+  .slideActive {
+    opacity: 1;
+    z-index: 2;
+    transition: opacity 0.55s ease-in-out;
+  }
+
+  .slideFrame {
+    position: absolute;
+    inset: calc(var(--crop) * -1) 0 0;
+  }
+
+  .slidePhoto {
+    object-fit: cover;
+    object-position: 50% var(--y);
+  }
+
+  /* A close-up sized to keep its chin clear: 4:5 as shot, with the right and bottom edges
+     melting into a backdrop of the same colours. */
+  .slideLifted {
+    --lifted-h: calc((var(--hero-h) - var(--text-h) - 10px) / var(--chin));
+    background: var(--backdrop);
+  }
+
+  .slideLifted .slideFrame {
+    --edges:
+      linear-gradient(to right, #000 72%, transparent 99%),
+      linear-gradient(to bottom, #000 74%, rgb(0 0 0 / 0.75) 83%, rgb(0 0 0 / 0.3) 92%, transparent 100%);
+    inset: calc(var(--lifted-h) * var(--trim) * -1) auto auto 0;
+    width: calc(var(--lifted-h) * 0.8);
+    height: var(--lifted-h);
+    -webkit-mask-image: var(--edges);
+    mask-image: var(--edges);
+    -webkit-mask-composite: source-in;
+    mask-composite: intersect;
+  }
+
+  /* Each photo carries its own fade, in its own dark tones and only as strong as it needs.
+     Full strength behind the logo, then easing away above it and to its right. */
+  .slide::after {
+    --right: linear-gradient(to right, #000 var(--text-w), rgb(0 0 0 / 0.35) calc(var(--text-w) + 40vw));
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+      to top,
+      rgb(var(--tint) / calc(var(--fade) + 0.06)) 0,
+      rgb(var(--tint) / calc(var(--fade) + 0.02)) calc(var(--text-h) * 0.6),
+      rgb(var(--tint) / var(--fade)) calc(var(--text-h) - 4px),
+      rgb(var(--tint) / calc(var(--fade) * 0.72)) calc(var(--text-h) + 3%),
+      rgb(var(--tint) / calc(var(--fade) * 0.4)) calc(var(--text-h) + 7%),
+      rgb(var(--tint) / calc(var(--fade) * 0.14)) calc(var(--text-h) + 12%),
+      rgb(var(--tint) / 0) calc(var(--text-h) + 17%)
+    );
+    -webkit-mask-image: var(--right);
+    mask-image: var(--right);
+  }
+
+  .text {
+    position: relative;
+    z-index: 1;
+    gap: calc(var(--name) * 0.1);
+    padding: 0 16px 16px;
+  }
+
+  .label,
+  .headline {
+    color: #ffffff;
+  }
+
+  .label {
+    line-height: 14px;
+    white-space: nowrap;
+  }
+
+  .headline {
+    font-size: var(--name);
+  }
+
+  .headlineWordThomas {
+    font-size: calc(var(--name) * 9.1 / 11); /* same proportion as desktop */
+  }
+
+  .headlineLabel {
+    margin-bottom: calc(var(--name) * 0.1);
   }
 }
 
@@ -149,5 +252,50 @@
   .headlineLabel,
   .audience {
     font-size: 12px;
+  }
+}
+
+/* Phones held sideways and other wide, short windows: name beside the photo, as on desktop */
+@media (max-width: 900px) and (min-aspect-ratio: 7/8) {
+  .hero {
+    --name: max(24px, min(11vw, (var(--hero-h) - 54px) / 2.688));
+    --photo-w: min(48vw, 100vw - 340px, var(--hero-h) * 1.35);
+    background: #ffffff;
+  }
+
+  .phonePhotos {
+    left: auto;
+    width: var(--photo-w);
+  }
+
+  .slideFrame {
+    top: 0;
+  }
+
+  .slidePhoto {
+    object-position: 50% var(--wide-y);
+  }
+
+  .slideLifted {
+    --lifted-h: min((var(--hero-h) - 8px) / var(--chin), var(--photo-w) * 1.5);
+  }
+
+  .slide::after {
+    display: none;
+  }
+
+  .label,
+  .headline {
+    color: #0e0e0d;
+  }
+}
+
+@media (max-width: 900px) and (prefers-reduced-motion: reduce) {
+  .text {
+    animation: none;
+  }
+
+  .slideActive {
+    transition: none;
   }
 }
