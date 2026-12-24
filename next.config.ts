@@ -1,4 +1,5 @@
 import type { NextConfig } from 'next'
+import photoSizes from './src/images/sizes.json'
 
 const isDev = process.env.NODE_ENV !== 'production'
 
@@ -21,10 +22,11 @@ const csp = [
 
 const nextConfig: NextConfig = {
   images: {
-    formats: ['image/avif', 'image/webp'],
-    qualities: [75, 90],
-    deviceSizes: [640, 768, 1024, 1280, 1600],
-    imageSizes: [16, 32, 48, 64, 96, 128, 256, 384],
+    // Photos are ready-made files, not resized by the host. See scripts/photos.mjs.
+    loader: 'custom',
+    loaderFile: './src/images/loader.ts',
+    deviceSizes: photoSizes.deviceSizes,
+    imageSizes: photoSizes.imageSizes,
   },
   // Enables gzip/brotli compression
   compress: true,
@@ -43,6 +45,11 @@ const nextConfig: NextConfig = {
           { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' },
           { key: 'Permissions-Policy', value: 'camera=(), microphone=(), geolocation=(), payment=()' },
         ],
+      },
+      {
+        // The names change whenever a photo changes, so browsers can keep these for a year.
+        source: '/photos/:path*',
+        headers: [{ key: 'Cache-Control', value: 'public, max-age=31536000, immutable' }],
       },
     ]
   },

@@ -4,7 +4,9 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
+    "build": "npm run photos:check && next build",
+    "photos": "node scripts/photos.mjs",
+    "photos:check": "node scripts/photos.mjs --check",
     "start": "next start",
     "lint": "eslint"
   },

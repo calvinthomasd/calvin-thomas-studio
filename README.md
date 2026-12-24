@@ -1,3 +1,17 @@
+# Calvin Thomas Studio
+
+## Adding or replacing a photo
+
+1. Put the original in `public/` (or replace the file that's there).
+2. If it's new, use its address in the code.
+3. Run `npm run photos`.
+
+This makes every size the site needs in `public/photos/`. Commit those files and
+`src/images/photos.json` along with the photo. If you forget, the build stops and says which
+photo needs it. Sizes and quality are set in `src/images/sizes.json`.
+
+---
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
