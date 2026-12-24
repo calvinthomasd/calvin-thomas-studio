@@ -5,7 +5,7 @@ import styles from './BookingActions.module.css'
 const BOOKING_URL = 'https://calvin-thomas-studio-ltd.square.site'
 
 interface BookingActionsProps {
-  placement?: 'packages' | 'gallery' | 'about'
+  placement?: 'packages' | 'gallery'
   pricingHref?: string
 }
 

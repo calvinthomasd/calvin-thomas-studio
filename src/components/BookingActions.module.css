@@ -39,17 +39,6 @@
   padding: 0 32px 96px;
 }
 
-.about {
-  background: #ffffff;
-  padding: 72px 48px 96px;
-}
-
-@media (max-width: 900px) {
-  .about {
-    padding: 0 28px 72px;
-  }
-}
-
 @media (max-width: 768px) {
   .gallery {
     padding: 0 16px 72px;

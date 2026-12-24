@@ -1,7 +1,6 @@
 import AboutHero from '@/components/AboutHero'
 import AboutCalvin from '@/components/AboutCalvin'
 import AboutGabi from '@/components/AboutGabi'
-import BookingActions from '@/components/BookingActions'
 
 export const metadata = {
   title: { absolute: 'Calvin Thomas & Gabriella Pirraglia | Toronto Photographers' },
@@ -28,7 +27,6 @@ export default function AboutPage() {
       <AboutHero />
       <AboutCalvin />
       <AboutGabi />
-      <BookingActions placement="about" />
     </main>
   )
 }
